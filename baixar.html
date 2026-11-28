@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar arquivos — EDIJALME</title>
+<meta name="theme-color" content="#a5121c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a5121c'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='white' font-family='Arial'%3EE%3C/text%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --vermelho:#a5121c; --vermelho-esc:#7d0d15; --vermelho-claro:#fdeced;
+    --tinta:#1e2226; --cinza:#6c757d; --borda:#e6e0e0; --fundo:#f6f2f1;
+  }
+  body{
+    margin:0; background:var(--fundo); color:var(--tinta);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.45;
+  }
+  .topo{
+    background:linear-gradient(135deg,var(--vermelho),var(--vermelho-esc));
+    color:#fff; padding:22px 18px 26px; border-radius:0 0 22px 22px;
+  }
+  .marca{font-size:11px; letter-spacing:2px; font-weight:700; opacity:.85; text-transform:uppercase}
+  .topo h1{margin:6px 0 4px; font-size:23px; line-height:1.2}
+  .topo p{margin:0; font-size:13px; opacity:.9}
+  main{padding:18px 14px 40px; max-width:640px; margin:0 auto}
+  .cartao{
+    background:#fff; border:1px solid var(--borda); border-radius:16px;
+    padding:16px; margin-bottom:14px; box-shadow:0 2px 10px rgba(0,0,0,.04);
+  }
+  .cartao h2{margin:0 0 4px; font-size:16px}
+  .cartao .sub{margin:0 0 12px; font-size:13px; color:var(--cinza)}
+  a.botao{
+    display:flex; align-items:center; gap:10px; text-decoration:none;
+    background:var(--vermelho); color:#fff; font-weight:700; font-size:15px;
+    padding:14px 16px; border-radius:12px; justify-content:center;
+    box-shadow:0 2px 8px rgba(165,18,28,.25);
+  }
+  a.botao:active{transform:translateY(1px)}
+  a.botao.secundario{
+    background:#fff; color:var(--vermelho); border:1.5px solid var(--vermelho);
+    box-shadow:none; margin-top:10px;
+  }
+  .lista{list-style:none; margin:0; padding:0}
+  .lista li{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:11px 0; border-bottom:1px dashed var(--borda); font-size:14px;
+  }
+  .lista li:last-child{border-bottom:0; padding-bottom:0}
+  .lista .nome{font-weight:600}
+  .lista .info{display:block; font-size:11.5px; color:var(--cinza); font-weight:400}
+  .lista a{
+    color:var(--vermelho); font-weight:700; text-decoration:none; font-size:13px;
+    border:1.5px solid var(--vermelho); border-radius:8px; padding:6px 11px; white-space:nowrap;
+  }
+  .dica{
+    background:var(--vermelho-claro); border:1px solid #f3cdd0; color:#6d1116;
+    border-radius:12px; padding:12px 14px; font-size:13px; margin-bottom:14px;
+  }
+  .dica b{color:var(--vermelho-esc)}
+  .passos{font-size:13.5px; color:#333; margin:0; padding-left:20px}
+  .passos li{margin-bottom:7px}
+  .rodape{text-align:center; font-size:11.5px; color:#9aa0a6; padding:6px 0 0}
+  code{background:#f1eceb; padding:1px 5px; border-radius:5px; font-size:12.5px}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="marca">Edijalme · controle de validade</div>
+  <h1>Baixar os arquivos</h1>
+  <p>Toque no botão, escolha a pasta do celular e pronto.</p>
+</header>
+
+<main>
+
+  <div class="dica">
+    <b>Comece pelo ZIP.</b> Ele já vem com o app, o README e o PDF de exemplo — é só descompactar e abrir o <code>index.html</code>.
+  </div>
+
+  <section class="cartao">
+    <h2>📦 Pacote completo (.zip)</h2>
+    <p class="sub">137 KB · 6 arquivos · com instruções de hospedagem</p>
+    <a class="botao" href="edijalme-app.zip" download>⬇ Baixar edijalme-app.zip</a>
+    <a class="botao secundario" href="index.html" target="_blank" rel="noopener">👁 Abrir o app agora (sem baixar)</a>
+  </section>
+
+  <section class="cartao">
+    <h2>📄 Arquivos separados</h2>
+    <p class="sub">Se preferir baixar um por um</p>
+    <ul class="lista">
+      <li>
+        <span class="nome">index.html<span class="info">O app inteiro (216 KB) — funciona offline</span></span>
+        <a href="index.html" download>Baixar</a>
+      </li>
+      <li>
+        <span class="nome">README.md<span class="info">Passo a passo de hospedagem e link público</span></span>
+        <a href="README.md" download>Baixar</a>
+      </li>
+      <li>
+        <span class="nome">exemplo-como-fica-o-pdf.pdf<span class="info">PDF de exemplo com o QR Code no canto</span></span>
+        <a href="exemplo-como-fica-o-pdf.pdf" download>Baixar</a>
+      </li>
+      <li>
+        <span class="nome">netlify.toml<span class="info">Configuração para publicar no Netlify</span></span>
+        <a href="netlify.toml" download>Baixar</a>
+      </li>
+      <li>
+        <span class="nome">roteiro-visitas.html<span class="info">Atalho com o nome antigo (redireciona)</span></span>
+        <a href="roteiro-visitas.html" download>Baixar</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="cartao">
+    <h2>🔐 Senha e código</h2>
+    <p class="sub">O app abre numa tela de login. Já o link de cada loja pede um <b>código</b>.</p>
+    <ul class="lista">
+      <li><span class="nome">Senha padrão do app<span class="info">Troque no primeiro acesso: barra abaixo das abas → Criar senha</span></span>
+        <a href="#" style="pointer-events:none">1234</a></li>
+      <li><span class="nome">Código da loja<span class="info">Aparece em “🔗 Link público do relatório” — Copiar / Novo</span></span>
+        <a href="#" style="pointer-events:none">ex.: SF3N</a></li>
+    </ul>
+  </section>
+
+  <section class="cartao">
+    <h2>🗄 Onde os dados ficam salvos</h2>
+    <p class="sub">O pacote já vem com o back-end <b>api.php</b> (PHP + SQLite).</p>
+    <ol class="passos">
+      <li>Suba a pasta na hospedagem <b>com PHP</b> (Hostinger, HostGator, Locaweb, InfinityFree…).</li>
+      <li>Abra o app: o selo fica <b>🟢 Banco de dados: conectado</b>.</li>
+      <li>Pronto: os produtos ficam no servidor e aparecem em qualquer celular.</li>
+    </ol>
+    <p class="sub" style="margin-top:10px">Netlify / Vercel / GitHub Pages <b>não rodam PHP</b> — nesses, os dados ficam só no aparelho.</p>
+  </section>
+
+  <section class="cartao">
+    <h2>📱 Como abrir no celular</h2>
+    <ol class="passos">
+      <li>Baixe o <b>index.html</b> (ou o zip).</li>
+      <li>Abra o <b>Gerenciador de Arquivos</b> → pasta <b>Downloads</b>.</li>
+      <li>Toque no arquivo → <b>Abrir com</b> → <b>Chrome</b>. Ele roda direto, sem instalar nada.</li>
+      <li>Se o celular não abrir HTML, use o app <b>“HTML Viewer”</b> da Play Store (grátis) — ou hospede e acesse pelo link (passo a passo no README).</li>
+    </ol>
+  </section>
+
+  <section class="cartao">
+    <h2>💾 Guarde o backup</h2>
+    <p class="sub">Dentro do app: <b>💾 Backup</b> gera um <code>.json</code> com todos os produtos e fotos. Se trocar de celular, use <b>📥 Importar JSON</b>.</p>
+  </section>
+
+  <p class="rodape">Edijalme · controle de validade<br>Promotor EDIJALME · Coordenador TALMON · Gerente GRIFO</p>
+
+</main>
+</body>
+</html>
